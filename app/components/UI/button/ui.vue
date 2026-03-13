@@ -37,8 +37,7 @@ const classes = computed(() => [
 .button {
   display: flex;
   align-items: center;
-  width: 100%;
-  height: 40px;
+  height: 32px;
   border: none;
   border-radius: 4px;
   cursor: pointer;
@@ -77,6 +76,10 @@ const classes = computed(() => [
     .button__text {
       color: var(--main-on-secondary);
     }
+
+    &:hover {
+      background-color: var(--pallete-success);
+    }
   }
 
   &.color_secondary-2 {
@@ -87,7 +90,7 @@ const classes = computed(() => [
     }
 
     &:hover {
-      background-color: var(--main-secondary);
+      background-color: var(--pallete-success);
 
       .button__text {
         color: var(--main-on-secondary);
@@ -103,6 +106,14 @@ const classes = computed(() => [
     }
   }
 
+  &.color_error {
+    background-color: var(--pallete-error);
+
+    .button__text {
+      color: var(--main-on-primary);
+    }
+  }
+
   /* decorations */
 
   &.decoration_none {
@@ -111,6 +122,15 @@ const classes = computed(() => [
 
     :deep(path) {
       fill: var(--main-on-surface);
+    }
+  }
+
+  &.decoration_none.color_error {
+    background-color: unset;
+    border-color: unset;
+
+    .button__text {
+      color: var(--pallete-error);
     }
   }
 
