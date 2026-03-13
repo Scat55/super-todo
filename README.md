@@ -1,75 +1,36 @@
-# Nuxt Minimal Starter
+# Super Todo - Nuxt 4
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Простой фронтенд на Nuxt 4 для управления заметками и todo.  
+Проект полностью готов к запуску через **Docker**, чтобы не зависеть от локальной среды.
 
-## Setup
+## Требования
 
-Make sure to install dependencies:
+- Docker ≥ 20.x
+- Docker Compose ≥ 2.x
 
-```bash
-# npm
-npm install
+## Быстрый старт
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+1. Клонируем репозиторий:
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+git clone <URL_репозитория>
+cd super-todo
 ```
 
-## Production
-
-Build the application for production:
+2. Сборка и запуск контейнера:
 
 ```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+docker compose up --build -d
 ```
-
-Locally preview production build:
-
+3. Открываем приложение в браузере:
 ```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
+http://localhost:3000
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## Особенности проекта
+
+- Pinia для управления состоянием заметок и todo
+- Undo/Redo действий
+- Данные хранятся в localStorage
+- UUID для элементов генерируется через пакет uuid для кроссплатформенности
+- Полностью готово для локальной разработки через Docker
