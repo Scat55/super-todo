@@ -13,7 +13,7 @@
 1. Клонируем репозиторий:
 
 ```bash
-git clone <URL_репозитория>
+git clone https://github.com/Scat55/super-todo
 cd super-todo
 ```
 
